@@ -16,7 +16,7 @@ window.PROFILE = Object.freeze({
   location: "Maharashtra, India",
   availability: "Open to opportunities", // set to "" to hide
   links: {
-    email: "TODO@example.com", // TODO: your public email
+    email: "rupeshbumredkar@gmail.com",
     linkedin: "https://www.linkedin.com/in/rupesh-umredkar-304a80329/",
     github: "https://github.com/RU2p",
     trailblazer: "https://www.salesforce.com/trailblazer/ru2p",
