@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rupesh Umredkar | Salesforce Developer</title>
+  <meta name="description" content="Rupesh Umredkar, Salesforce developer: Apex, LWC, Flow, integrations and Agentforce. Projects, skills and certifications.">
+  <meta property="og:title" content="Rupesh Umredkar | Salesforce Developer">
+  <meta property="og:description" content="Salesforce developer building with Apex, LWC, Flow, integrations and Agentforce.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23080c18'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='800' font-size='30' text-anchor='middle' fill='%23fbbf24'%3ERU%3C/text%3E%3C/svg%3E">
+  <meta name="theme-color" content="#0b1020">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="aurora" aria-hidden="true"></div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="#top" id="brand" aria-label="Home"></a>
+    <nav aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#certs">Certs</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="icon-btn" id="theme" aria-label="Toggle light and dark theme">◐</button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow" id="availability"></p>
+      <h1 id="name"></h1>
+      <p class="role">I am a <span id="typed"></span><span class="caret" aria-hidden="true">|</span></p>
+      <p class="tagline" id="tagline"></p>
+      <div class="cta" id="cta"></div>
+      <div class="stats" id="stats"></div>
+    </section>
+
+    <section id="about" class="reveal"><h2>About</h2><div id="aboutText" class="prose"></div></section>
+    <section id="skills" class="reveal"><h2>Skills &amp; Stack</h2><div id="skillGrid" class="grid"></div></section>
+    <section id="projects" class="reveal">
+      <h2>Projects</h2>
+      <div class="filters" id="filters" role="tablist" aria-label="Filter projects"></div>
+      <div id="projectGrid" class="grid"></div>
+    </section>
+    <section id="experience" class="reveal"><h2>Experience</h2><ol class="timeline" id="timeline"></ol></section>
+    <section id="certs" class="reveal"><h2>Certifications</h2><div class="chips" id="certList"></div></section>
+    <section id="writing" class="reveal" hidden><h2 id="postsHeading"></h2><ul class="links" id="postList"></ul></section>
+    <section id="contact" class="reveal">
+      <h2>Let's talk</h2>
+      <p class="prose">Have a project, a role or a question? The fastest way to reach me:</p>
+      <div class="cta" id="contactLinks"></div>
+    </section>
+  </main>
+
+  <footer><span id="year"></span> · Built with plain HTML, CSS and JS · <a href="#top">Back to top</a></footer>
+
+  <noscript><p style="padding:2rem">Enable JavaScript to view this portfolio.</p></noscript>
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
